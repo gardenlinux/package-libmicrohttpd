@@ -1,5 +1,5 @@
 version_orig="1.0.11"
 version="${version_orig}-1"
-version_suffix="gl0~bp2150"
+version_suffix="gl0"
 
 git_src -b "debian/$version" "https://salsa.debian.org/debian/libmicrohttpd.git"
